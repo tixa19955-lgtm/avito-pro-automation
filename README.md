@@ -1,0 +1,2 @@
+# avito-pro-automation
+Autoloading
